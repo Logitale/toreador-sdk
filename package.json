@@ -1,13 +1,13 @@
 {
   "name": "@toreador/sdk",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Official TypeScript SDK for the Toreador API: fiat-denominated crypto checkouts paid in stablecoins (USDC, USDT, EURC) or native crypto, QR codes, payment status, webhooks with HMAC-signed events, accounting export. Non-custodial.",
   "license": "MIT",
-  "author": "Toreador <dev@toreador.io> (https://toreador.io)",
+  "author": "Toreador <support@toreador.io> (https://toreador.io)",
   "homepage": "https://toreador.io/docs#sdk",
   "bugs": {
     "url": "https://github.com/Logitale/toreador-sdk/issues",
-    "email": "dev@toreador.io"
+    "email": "support@toreador.io"
   },
   "repository": {
     "type": "git",

@@ -10,7 +10,8 @@ Official TypeScript SDK for the [Toreador](https://toreador.io) API.
 
 Accept crypto payments without holding funds: you invoice in **USD or EUR**, the payer
 picks a **stablecoin and a network** (USDC, USDT, EURC and more on Ethereum, Base, Polygon,
-Arbitrum, BNB Chain, Avalanche, Solana) or native crypto, and the payment goes straight to
+Arbitrum, BNB Chain, Avalanche; USDC on Solana when your receiving wallet is a Solana wallet)
+or native crypto, and the payment goes straight to
 the wallet registered on your account. You are notified of the on-chain confirmation through
 **HMAC-signed webhooks** or by polling. Zero dependencies.
 

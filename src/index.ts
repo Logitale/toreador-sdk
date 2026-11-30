@@ -105,7 +105,7 @@ export type HistoryResponse = Page<PaymentRecord>;
 // ---- Checkouts (fiat-denominated, the canonical resource for integrations) ----
 
 export interface CreateCheckoutRequest {
-  /** Invoice amount in fiat. */
+  /** Invoice amount in fiat: minimum 0.01, rounded to the nearest cent (the response returns the amount recorded). */
   amount: number | string;
   currency: "USD" | "EUR";
   /** Receiving address. Must be one of the wallets registered on your account. */
